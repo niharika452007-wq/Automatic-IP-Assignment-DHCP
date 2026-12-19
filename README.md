@@ -1,7 +1,6 @@
 # Automatic IP Address Assignment Using DHCP
-## Project Overview
-
-This project demonstrates Automatic IP Address Assignment using DHCP (Dynamic Host Configuration Protocol) in Cisco Packet Tracer.
+## OverView
+ Automatic IP Address Assignment using DHCP (Dynamic Host Configuration Protocol) in Cisco Packet Tracer.
 
 DHCP automatically assigns IP addresses and other network configuration details to connected devices without manually configuring each computer.
 
